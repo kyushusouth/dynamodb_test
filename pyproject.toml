@@ -1,0 +1,14 @@
+[project]
+name = "dynamodb-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.40.1",
+    "fastapi[standard]>=0.116.1",
+    "locust>=2.37.14",
+    "moto[server]>=5.1.9",
+    "pydantic>=2.11.7",
+    "requests>=2.32.4",
+]
