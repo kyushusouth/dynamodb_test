@@ -9,6 +9,7 @@ dependencies = [
     "fastapi[standard]>=0.116.1",
     "locust>=2.37.14",
     "moto[server]>=5.1.9",
+    "numpy>=2.3.2",
     "pydantic>=2.11.7",
     "requests>=2.32.4",
 ]

@@ -3,7 +3,6 @@ import random
 import time
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
-from typing import Union
 
 import boto3
 from fastapi import FastAPI, HTTPException
